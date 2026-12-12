@@ -18,7 +18,7 @@ a dependency is added.
 |---|---|---|
 | EA, *C&C Generals / Zero Hour* source | GPL-3.0 + EA §7 terms | The kind of game this SDK runs. Studied to learn which D3D8 / Win32 surface a DX8-era engine needs. No file was copied. `EA_ADDITIONAL_TERMS.md` is reproduced for the games built on this SDK, not because the SDK derives from EA's code. |
 | fbraz3/GeneralsX | GPL-3.0 | Cross-platform port of the above. Studied for behaviour, cited in comments as `GeneralsX <file>:<line>`. No code copied. |
-| Lolendor/Generals-WebAssembly | GPL-3.0 (AI-generated fork) | Low-trust reference for the WebGL2 approach. Behaviour only. |
+| Lolendor/Generals-WebAssembly | GPL-3.0 | A third-party port, used as a behavioural reference only for the WebGL2 approach; no code copied. |
 | DXVK, `d3d9_fixed_function.cpp` | zlib | Behavioural model for `runtime/graphics-ff/`. If a line is ever copied, add the zlib notice to that file. |
 | Wine `wined3d` | LGPL-2.1 | Cross-check only. Never paste: it would pull LGPL text into a GPL file. |
 
