@@ -138,7 +138,7 @@ Formal ABI: `runtime/include/dx8wasm/contract.h`.
 
 ## 11. Provenance & the reference port
 
-Copyright-bearing upstreams (both GPL-3.0-or-later, both preserve EA's §7 terms): **EA** (GPLv3 *Generals/Zero Hour* source, the root) and **fbraz3/GeneralsX** (the human-authored cross-platform port — our authoritative derivative upstream). **Lolendor/Generals-WebAssembly** (EA → GeneralsX → Mac/iOS → Lolendor) is an **AI-generated** web fork: we use it only as a low-trust *reference* for the WebGL2 approach, not an authoritative upstream or attribution target. AI generation doesn't strip GPL — it derives from EA's engine, so anything drawn from it stays GPL-3.0-or-later. We **prefer re-deriving** the web-agnostic layers against GeneralsX + EA + the D3D8 spec over copying Lolendor, plus DXVK (permissive) for the fixed-function core. See `docs/LICENSING.md` for provenance rules.
+Copyright-bearing upstreams (both GPL-3.0-or-later, both preserve EA's §7 terms): **EA** (GPLv3 *Generals/Zero Hour* source, the root) and **fbraz3/GeneralsX** (the cross-platform port — our authoritative derivative upstream). **Lolendor/Generals-WebAssembly** (EA → GeneralsX → Mac/iOS → Lolendor) is a third-party port, used as a behavioural reference only for the WebGL2 approach; no code copied, and it is not an upstream or attribution target. Anything drawn from it would stay GPL-3.0-or-later, since it derives from EA's engine. We **prefer re-deriving** the web-agnostic layers against GeneralsX + EA + the D3D8 spec over copying Lolendor, plus DXVK (permissive) for the fixed-function core. See `docs/LICENSING.md` for provenance rules.
 
 ## 12. Alternatives & the decision framework (know when NOT to use dx8wasm)
 

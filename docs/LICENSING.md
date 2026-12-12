@@ -92,16 +92,16 @@ Two upstreams matter for copyright and attribution, both **GPL-3.0-or-later** an
 both carrying EA's §7 terms verbatim:
 
 - **EA** — original *Generals / Zero Hour* source (GPLv3, Feb 2025). The root.
-- **fbraz3/GeneralsX** — the human-authored cross-platform port that preserves
+- **fbraz3/GeneralsX** — the cross-platform port that preserves
   EA's GPLv3 + §7 notices. This is our authoritative derivative upstream; keep
   its copyright on any file extracted from it and mirror fixes back where useful.
 
-**Lolendor/Generals-WebAssembly** is an **AI-generated** web fork further down
-the chain (EA → GeneralsX → Mac/iOS → Lolendor). We treat it as a low-trust
-**reference implementation** for the web/WebGL2 approach — *not* an authoritative
-upstream and *not* an attribution target. AI generation does **not** strip GPL:
-it derives from EA's engine, so anything taken from it is still GPL-3.0-or-later.
-Because its provenance and header hygiene are unreliable, **prefer re-deriving
+**Lolendor/Generals-WebAssembly** is a third-party web port further down
+the chain (EA → GeneralsX → Mac/iOS → Lolendor). We use it as a
+**behavioural reference** for the web/WebGL2 approach, with no code copied — *not* an
+authoritative upstream and *not* an attribution target. It derives from EA's engine, so
+anything taken from it would still be GPL-3.0-or-later. We did not audit its per-file
+provenance, so **prefer re-deriving**
 the web layer against GeneralsX + EA + the D3D8 spec over copy-pasting Lolendor**;
 where we do follow its approach, the result is our own GPLv3 code, not a Lolendor
 attribution.
