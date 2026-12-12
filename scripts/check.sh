@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# SPDX-License-Identifier: GPL-3.0-only
+# SPDX-License-Identifier: GPL-3.0-or-later
 # Fast mechanical guardrails (no build, no tests) — the checks that caught real
 # mistakes this project has already made:
 #   1. SPDX headers present and non-conflicting on every source file

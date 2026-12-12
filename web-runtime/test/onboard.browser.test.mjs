@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Headless check of client-side asset onboarding (onboard.js). The native folder
 // picker can't be automated, but the logic that matters — validate + recursive
 // filtered import into OPFS — is exercised by using an OPFS-backed directory as

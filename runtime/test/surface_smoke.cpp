@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Texture upload via the D3D8 SURFACE path — the route GeneralsX's TextureClass
 // uses (dx8wasm's own Texture8::LockRect is never called by the engine). Exercises
 // CreateImageSurface -> Surface8::LockRect/UnlockRect -> Texture8::GetSurfaceLevel

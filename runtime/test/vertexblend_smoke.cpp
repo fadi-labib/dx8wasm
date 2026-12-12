@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Vertex blending (D3DFVF_XYZB1-5) had no instrument at all: it rides the FVF position bits,
 // not a D3DRS_*/D3DTSS_*/D3DTOP_*/D3DFMT_* token, so its absence from a capture proved nothing
 // either way (docs/measured-gap.json says exactly this). Worse, bind_pipeline would bind such a

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Validates compatlib Tier 2: module stubs, synchronous CreateThread (the body
 // runs before it returns), CloseHandle on a thread pseudo-handle (must not
 // fclose), and a registry write/read round-trip incl. the missing-value ->

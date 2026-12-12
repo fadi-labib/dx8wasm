@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Proves SDL3 builds to wasm and hands back a usable WebGL2 context.
 #include "platform/platform.h"
 #include <emscripten.h>

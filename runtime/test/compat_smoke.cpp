@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Validates compatlib Tier 0 timing. All timers share one clock, so QPC/QPF
 // (seconds) scaled to ms must track GetTickCount, and QPF is the fixed 1e6.
 // Also exercises the no-op/debug shims for a crash check. Reports [1,0,0,255]

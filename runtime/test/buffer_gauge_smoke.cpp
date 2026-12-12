@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Covers the buffer-upload GAUGES themselves -- gl.buf_waste_ratio and the two defect
 // counters -- which buffer_range_smoke deliberately does not touch: the gauges emit once per
 // second from Present, and a one-frame smoke would assert across an emission that never

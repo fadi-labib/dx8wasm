@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // The way Generals' Render2DClass actually draws its UI: plain XYZ vertices already in CLIP space
 // (identity world/view/projection), positions derived from pixel coordinates with the D3D -0.5 px
 // bias (WW3D::Set_Screen_UV_Bias), exclusive atlas UVs, LINEAR filtering. Not XYZRHW. A 10-texel

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 #include "platform/platform.h"
 #include "dx8wasm/contract.h"
 #include <SDL3/SDL.h>

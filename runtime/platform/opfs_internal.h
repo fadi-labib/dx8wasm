@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 //
 // Wire format shared between opfs_bridge.cpp (this side of the handshake) and
 // web/opfs-io-worker.js in the game repo (the other side). The JS mirrors these slot

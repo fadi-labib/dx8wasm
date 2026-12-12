@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Cross-language check: the Python packer (asset-tools/pack.py) and the JS
 // decoder (web-runtime/gaxd.js) must agree byte-for-byte. Uses Node's built-in
 // brotli as the injected decompressor. Run: node web-runtime/test/gaxd.test.mjs

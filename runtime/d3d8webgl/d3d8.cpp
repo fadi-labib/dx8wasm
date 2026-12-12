@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // The IDirect3D8 factory. Full COM vtable; CreateDevice + adapter/caps queries
 // are real enough for device creation, the rest are permissive stubs.
 #include "d3d8/d3d8.h"

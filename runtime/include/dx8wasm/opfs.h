@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 //
 // dx8wasm OPFS bridge — ranged reads of large read-only files (game archives) served
 // from the Origin Private File System on demand, so they need not be resident in the

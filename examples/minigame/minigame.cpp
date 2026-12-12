@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Minimal end-to-end integration example — the template a real DX8 game follows.
 // It uses ONLY the public dx8wasm surface: the runtime contract (init + input
 // pump) plus the stock D3D8 API. A keyboard-controllable sprite is drawn as a

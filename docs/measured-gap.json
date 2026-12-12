@@ -1,5 +1,5 @@
 {
-  "license": "GPL-3.0-only",
+  "license": "GPL-3.0-or-later",
   "provenance": {
     "measuredAgainst": "C&C Generals Zero Hour",
     "sourceRepo": "generals-dx8wasm",

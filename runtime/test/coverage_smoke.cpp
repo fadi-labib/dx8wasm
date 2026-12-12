@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Drives the 2.5 coverage/fallback layer: feed the device three unhandled tokens
 // (a render state, hit 3x to exercise telemetry coalescing, a texture-stage op,
 // and a texture format), then assert the contract counters incremented, the

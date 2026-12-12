@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // A repeatable framebuffer digest for determinism checking. FNV-1a over the read-back bytes,
 // chained across passes so a whole sequence of sub-scenes folds into one 32-bit value. Lives in
 // runtime/test/ on purpose: this is a harness tool, not part of the SDK's public contract.

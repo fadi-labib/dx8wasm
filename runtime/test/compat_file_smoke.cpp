@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Validates compatlib Tier 1 on the emscripten filesystem: a file write/read
 // round-trip (incl. GetFileSize + GetFileAttributes), backslash-path
 // normalization, directory enumeration (FindFirstFile), and the GlobalAlloc

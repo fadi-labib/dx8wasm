@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Interactive browser demo of the d3d8webgl fixed-function pipeline. Two quads
 // animate every frame in a real canvas (not a headless 4x4 buffer):
 //   left  — a spinning TEXTURED quad (2x2 four-colour pattern, MODULATE)

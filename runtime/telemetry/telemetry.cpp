@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Ring-buffer telemetry (see runtime/include/dx8wasm/telemetry.h for the why).
 //
 // Single-consumer, multi-producer. A producer claims a slot with a CAS loop on the

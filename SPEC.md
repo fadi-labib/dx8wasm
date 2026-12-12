@@ -61,7 +61,7 @@ A game sits on top; dx8wasm supplies every layer beneath it. Strategy per layer 
 
 ## 5. Components
 
-All components are **GPL-3.0-only** (see §13 and `docs/LICENSING.md`). The
+All components are **GPL-3.0-or-later** (see §13 and `docs/LICENSING.md`). The
 "Origin" column notes where the code comes from; permissive origins are modeled
 for behavior, not license.
 
@@ -138,7 +138,7 @@ Formal ABI: `runtime/include/dx8wasm/contract.h`.
 
 ## 11. Provenance & the reference port
 
-Copyright-bearing upstreams (both GPL-3.0-only, both preserve EA's §7 terms): **EA** (GPLv3 *Generals/Zero Hour* source, the root) and **fbraz3/GeneralsX** (the human-authored cross-platform port — our authoritative derivative upstream). **Lolendor/Generals-WebAssembly** (EA → GeneralsX → Mac/iOS → Lolendor) is an **AI-generated** web fork: we use it only as a low-trust *reference* for the WebGL2 approach, not an authoritative upstream or attribution target. AI generation doesn't strip GPL — it derives from EA's engine, so anything drawn from it stays GPL-3.0-only. We **prefer re-deriving** the web-agnostic layers against GeneralsX + EA + the D3D8 spec over copying Lolendor, plus DXVK (permissive) for the fixed-function core. See `docs/LICENSING.md` for provenance rules.
+Copyright-bearing upstreams (both GPL-3.0-or-later, both preserve EA's §7 terms): **EA** (GPLv3 *Generals/Zero Hour* source, the root) and **fbraz3/GeneralsX** (the human-authored cross-platform port — our authoritative derivative upstream). **Lolendor/Generals-WebAssembly** (EA → GeneralsX → Mac/iOS → Lolendor) is an **AI-generated** web fork: we use it only as a low-trust *reference* for the WebGL2 approach, not an authoritative upstream or attribution target. AI generation doesn't strip GPL — it derives from EA's engine, so anything drawn from it stays GPL-3.0-or-later. We **prefer re-deriving** the web-agnostic layers against GeneralsX + EA + the D3D8 spec over copying Lolendor, plus DXVK (permissive) for the fixed-function core. See `docs/LICENSING.md` for provenance rules.
 
 ## 12. Alternatives & the decision framework (know when NOT to use dx8wasm)
 
@@ -154,7 +154,7 @@ Copyright-bearing upstreams (both GPL-3.0-only, both preserve EA's §7 terms): *
 
 ## 13. Licensing
 
-**GPL-3.0-only, uniformly, by choice.** This section originally planned to *extract* the core (`d3d8webgl`, `compatlib`, `web-runtime`, `asset-tools`) from EA's GPLv3 release via the Lolendor reference. That is not what happened: every file in the tree is an independent reimplementation carrying only its own SPDX header, so the SDK is not EA-derived and EA's GPL §7 terms do not bind it. They are reproduced in `EA_ADDITIONAL_TERMS.md` because consuming games (which compile EA's source) are GPLv3 derivatives and must carry them. `graphics-ff` models DXVK (zlib) behaviorally without copying code. Permissive relicensing of SDK components stays possible precisely because nothing was extracted; the moment something is, the affected component is GPLv3 + §7 for good. Authoritative details and the decision table: `docs/LICENSING.md` (§"Does this bind the SDK?"), plus `LICENSE` and `THIRD_PARTY_LICENSES.md`.
+**GPL-3.0-or-later, uniformly, by choice.** This section originally planned to *extract* the core (`d3d8webgl`, `compatlib`, `web-runtime`, `asset-tools`) from EA's GPLv3 release via the Lolendor reference. That is not what happened: every file in the tree is an independent reimplementation carrying only its own SPDX header, so the SDK is not EA-derived and EA's GPL §7 terms do not bind it. They are reproduced in `EA_ADDITIONAL_TERMS.md` because consuming games (which compile EA's source) are GPLv3 derivatives and must carry them. `graphics-ff` models DXVK (zlib) behaviorally without copying code. Permissive relicensing of SDK components stays possible precisely because nothing was extracted; the moment something is, the affected component is GPLv3 + §7 for good. Authoritative details and the decision table: `docs/LICENSING.md` (§"Does this bind the SDK?"), plus `LICENSE` and `THIRD_PARTY_LICENSES.md`.
 
 ## 14. Roadmap
 

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // compatlib Tier 2 — registry over an in-memory key/value store. Enough for a
 // game that reads a handful of settings (missing values return NOT_FOUND so the
 // game falls back to its defaults) and writes them back. Not persisted across

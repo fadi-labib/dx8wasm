@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Serve the integration example (or --verify it: screenshot, press an arrow key,
 // screenshot again, so the input pump -> sprite motion can be eyeballed).
 //   node scripts/minigame.mjs           -> build + serve at http://127.0.0.1:8081

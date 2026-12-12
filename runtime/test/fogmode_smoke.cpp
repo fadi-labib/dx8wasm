@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // The fog coverage counter only fires on a non-LINEAR/NONE mode, so a zero could never
 // distinguish "this game relies on linear fog" from "this game never touches fog"
 // (docs/CONFORMANCE.md, zero-hit findings). This emits a positive-usage telemetry counter on

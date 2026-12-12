@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Which D3DFORMATs this backend can actually carry. Shared deliberately: the factory's
 // CheckDeviceFormat must answer from the SAME predicate the texture path enforces, or the
 // two drift and the engine picks a format that only fails much later, at upload time.

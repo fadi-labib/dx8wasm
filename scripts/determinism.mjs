@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Determinism harness (Phase 4), across-process half. determinism_smoke already asserts that one
 // sequence digests identically when repeated inside a single process; this loads it in N fresh
 // page contexts and compares the digest between them. Fresh contexts (not fresh pages) are what

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Drives the 3.4 spot-light cone. Same quad (±0.5, normal +Z) and light position
 // (0,0,2) in both scenes; only the spot aim changes:
 //   aimed away  — quad is outside the outer cone -> spotAtten 0 -> black

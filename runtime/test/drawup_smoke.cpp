@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // User-pointer draw (DrawPrimitiveUP) — inline vertex data, no vertex/index
 // buffer bound. A full-screen magenta quad drawn as a 4-vertex triangle strip
 // straight from a stack array. Proves the scratch-buffer UP path. -> [255,0,255,255].

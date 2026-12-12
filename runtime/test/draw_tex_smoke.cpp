@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Drives the 2.4 texture path: upload an A8R8G8B8 texture, bind it, draw a
 // TEX1 quad with D3DTOP_MODULATE. Diffuse and texel are both non-identity in
 // some channel, so a correct readback proves BOTH sampling and the multiply.

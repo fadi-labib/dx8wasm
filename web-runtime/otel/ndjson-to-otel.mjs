@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Reduce dx8wasm telemetry NDJSON into a summary and into OpenTelemetry spans.
 //
 // The span exporter is deliberately file-based and dependency-light: a capture run

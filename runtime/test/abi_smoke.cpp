@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Verifies full-ABI vtable dispatch. Calls a spread of methods across low, mid,
 // and high vtable slots (incl. ones only present in the full interface) and
 // checks their return values — a wrong vtable layout would dispatch to the wrong

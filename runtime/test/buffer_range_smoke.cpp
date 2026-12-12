@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Covers GLBuffer::Unlock's PARTIAL-RANGE upload path (glBufferSubData), which no other smoke
 // reaches: every one of them locks a whole buffer, so they all take the glBufferData respecify
 // branch and would stay green if the sub-range path were completely broken. That gap is GT-09 (a

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Drives the 3.7 pre-transformed (D3DFVF_XYZRHW) path — screen-space vertices,
 // no transform pipeline, as UI/HUD uses. On a 4x4 viewport the quad covers screen
 // x in [2,4] (the right half), full height. Verifies the screen->clip mapping:

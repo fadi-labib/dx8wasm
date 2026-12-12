@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# SPDX-License-Identifier: GPL-3.0-only
+# SPDX-License-Identifier: GPL-3.0-or-later
 # PostToolUse hook wrapper (wired in .claude/settings.json). Runs the fast
 # mechanical guardrails after each Edit/Write; on failure, emits the output as
 # additionalContext so the model fixes it before committing. Silent on success.

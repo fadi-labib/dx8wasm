@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Headless end-to-end check of the browser asset pipeline: pack a fixture,
 // serve it (Range + COOP/COEP), drive loader.js in real Chromium, and assert
 // every file lands in OPFS byte-exact (compared by SHA-256), that the page is

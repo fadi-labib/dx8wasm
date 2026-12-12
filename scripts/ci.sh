@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# SPDX-License-Identifier: GPL-3.0-only
+# SPDX-License-Identifier: GPL-3.0-or-later
 # Full guardrail run: mechanical checks + pinned toolchain + every test suite.
 # The GitHub Actions workflow (.github/workflows/ci.yml) runs this same script on every push.
 set -euo pipefail

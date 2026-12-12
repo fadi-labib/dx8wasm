@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // The ad-hoc static servers (scripts/*.mjs, web-runtime/test/*.browser.test.mjs) map a request URL
 // onto a build directory. `path.join(root, url)` normalises ".." but does not confine the result:
 // GET /../../.git/config served the repo's own git config (verified 2026-09-03). resolveUnder()

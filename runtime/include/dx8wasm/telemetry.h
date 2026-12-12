@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 //
 // dx8wasm telemetry — the supported way for engine and runtime code to get numbers
 // and diagnostics out of a wasm build.

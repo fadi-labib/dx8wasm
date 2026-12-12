@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Validates compatlib Tier 3 D3DX math: translation transforms a point,
 // row-vector multiply order (v·(T·S) = scale-after-translate), inverse
 // (M·M⁻¹ = I), and FVF vertex sizing. Pure math; pass = [1,0,0,255].

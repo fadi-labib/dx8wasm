@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Headless GPU smoke: build the wasm smokes, load each in Chromium (SwiftShader),
 // assert the read-back pixel. Ordered gl -> platform -> d3d8 to isolate failures.
 import { execFileSync } from 'node:child_process';

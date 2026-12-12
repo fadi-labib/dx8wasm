@@ -35,4 +35,4 @@ unimplemented (never silently wrong).
 
 - [README](README.md): project summary, status, quickstart.
 - [Spec](SPEC.md): the original design.
-- [Licensing](docs/LICENSING.md): GPL-3.0-only by choice, independent-reimplementation stance, reference-source status.
+- [Licensing](docs/LICENSING.md): GPL-3.0-or-later by choice, independent-reimplementation stance, reference-source status.

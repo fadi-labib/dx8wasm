@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Drives the 3.6 Blinn specular path in isolation. A head-on directional light
 // (L = +Z) over a +Z-facing quad makes the half-vector H = normalize(L + V) with
 // V = +Z equal the normal, so N·H = 1 and pow(1, power) = 1. Diffuse is zeroed

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Build + run the conformance probe headlessly, then write docs/CONFORMANCE.md.
 // The render-state / texture-op / format tables are probed empirically (coverage
 // counters); the feature table is curated and paired with the verifying smoke.
