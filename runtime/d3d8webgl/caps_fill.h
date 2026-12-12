@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Shared fixed-function DX8 capability set. BOTH IDirect3D8::GetDeviceCaps (d3d8.cpp)
 // and IDirect3DDevice8::GetDeviceCaps (device.cpp) must report the SAME caps: the engine
 // queries the *device* object for its runtime feature selection (DX8Caps::Init_Caps ->

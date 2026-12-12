@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 #include "coverage/coverage.h"
 #include "dx8wasm/contract.h"
 #include "dx8wasm/telemetry.h"

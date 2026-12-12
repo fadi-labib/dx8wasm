@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // GAXD v2 archive decoder — pure, dependency-free, runs in browser and Node.
 //
 // Brotli decompression is *injected* (the browser has no native brotli, and we

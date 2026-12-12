@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Serve the spin_demo in a browser (or screenshot it headlessly with --shot).
 //   node scripts/demo.mjs            -> build + serve at http://127.0.0.1:8080
 //   node scripts/demo.mjs --shot out.png  -> build + render headlessly, save PNG

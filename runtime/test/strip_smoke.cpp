@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Drives the 3.8 non-TRIANGLELIST path with a triangle strip. A full-screen quad
 // as a 4-vertex strip: primitiveCount = 2, so the index count must be pc+2 = 4
 // (not pc*3 = 6). If the derivation were wrong, glDrawElements would read past

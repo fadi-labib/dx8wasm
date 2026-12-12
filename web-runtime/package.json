@@ -2,7 +2,7 @@
   "name": "dx8wasm-web-runtime",
   "version": "0.0.0",
   "private": true,
-  "license": "GPL-3.0-only",
+  "license": "GPL-3.0-or-later",
   "type": "module",
   "scripts": {
     "test": "node test/static-path.test.mjs && node test/gaxd.test.mjs && node test/loader.browser.test.mjs && node test/onboard.browser.test.mjs && node test/otel.test.mjs"

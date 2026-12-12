@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Conformance probe: exercises each D3D8 token against the real device and uses
 // the coverage counters (contract.h) to classify it HANDLED vs FALLBACK. Emits
 // JSON that scripts/conformance.mjs renders into docs/CONFORMANCE.md. This is a

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Drives the 3.5 linear-fog path. An unlit red quad sits at eye-depth z = 0.5
 // with fog range [start=0, end=1], so the fog factor is (1-0.5)/(1-0) = 0.5 —
 // the pixel blends halfway between the red surface and a blue fog colour:

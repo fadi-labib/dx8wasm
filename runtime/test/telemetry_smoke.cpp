@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Drives the telemetry ring: produce one of each record kind, drain, and assert the
 // NDJSON contains them; then overflow the ring and assert (a) the drop count is
 // reported rather than the records vanishing silently, and (b) the post-overflow

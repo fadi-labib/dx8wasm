@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# SPDX-License-Identifier: GPL-3.0-only
+# SPDX-License-Identifier: GPL-3.0-or-later
 # Configure + build all wasm targets. Uses emcc from PATH if present (CI's
 # setup-emsdk), else sources the local emsdk.
 set -euo pipefail

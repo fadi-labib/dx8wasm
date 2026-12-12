@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // graphics-ff: generate + cache a fixed-function GLSL program from the render
 // state key. 2.3 covered XYZ + DIFFUSE; 2.4 added a TEX1 sampler + one combiner.
 // The FF combiner now spans TWO texture stages (the D3D8 multitexture path the

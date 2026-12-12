@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Drives the 3.1 fixed-function lighting path with a single directional light.
 //   ambient scene — a back-facing quad (N·L clamps to 0) shows only global
 //                    ambient * material ambient; verifies the clamp + ambient term

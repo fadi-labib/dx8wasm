@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Determinism harness (Phase 4). A replay desyncs when identical inputs stop producing identical
 // state, so this renders one fixed sequence of sub-scenes TWICE through the same device and
 // asserts the two framebuffer digests match — that catches state the first pass left dirty.

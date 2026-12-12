@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Entry points this backend does not implement must FAIL, not return D3D_OK. A stub that
 // reports success with a plausible value gets its value consumed — the save/restore idiom
 // turns it into corrupted state, which is how a GetRenderState stub once blanked a whole UI

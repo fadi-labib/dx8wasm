@@ -47,7 +47,7 @@ node web-runtime/test/phase2.gpu.test.mjs
 ```
 
 ## License
-**GPL-3.0-only**, by choice, across the whole SDK. dx8wasm is an independent
+**GPL-3.0-or-later**, by choice, across the whole SDK. dx8wasm is an independent
 reimplementation: no code from EA's GPLv3 Generals release, from GeneralsX, or from
 any other fork was copied — every file is an SPDX-only original, and
 `docs/LICENSING.md` has the provenance rules. EA's GPL §7 additional terms are

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // The factory's capability queries must agree with what the texture path can actually do.
 // A blanket D3D_OK here is worse than a refusal: WW3D builds its whole supported-format table
 // from CheckDeviceFormat and then picks a format that only fails much later, at upload.

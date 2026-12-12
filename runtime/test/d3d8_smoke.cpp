@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Drives the D3D8 path end-to-end and reads back the cleared pixel.
 #include "d3d8/d3d8.h"
 #include <emscripten.h>

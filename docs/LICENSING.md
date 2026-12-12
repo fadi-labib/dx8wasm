@@ -1,6 +1,10 @@
 # Licensing
 
-**Default: dx8wasm is GPL-3.0-only, uniformly, across every component.**
+**Default: dx8wasm is GPL-3.0-or-later, uniformly, across every component.**
+
+*Changed 2026-12-12 from GPL-3.0-only to GPL-3.0-or-later by the sole copyright holder, to match
+the SPDX identifier the GeneralsX engine carries. Releases up to v0.2.0 were published as
+GPL-3.0-only and remain available under that license.*
 
 This default is a deliberate choice for simplicity and safety — but whether it's
 *legally required* depends on one thing: **do we copy EA/GeneralsX code, or only
@@ -19,7 +23,7 @@ reference it?**
 its own SPDX header — there is no upstream copyright notice anywhere under
 `runtime/`, `web-runtime/` or `asset-tools/` (check: `git grep -il "electronic arts" -- runtime web-runtime asset-tools`
 returns nothing). The SDK is therefore not EA-derived. We still ship it as
-GPL-3.0-only *by choice* — one license, no mixed-matrix footguns — until/unless we
+GPL-3.0-or-later *by choice* — one license, no mixed-matrix footguns — until/unless we
 deliberately go permissive. See [Does this bind the SDK?](#does-this-bind-the-sdk).
 
 - Full license text: [`LICENSE`](../LICENSE) (GNU GPL v3, 29 June 2007).
@@ -32,7 +36,7 @@ The trigger for GPL + EA §7 is **copying/deriving code**, not reading it.
 | What we do with EA/GeneralsX | SDK is EA-derived? | SDK license |
 |---|---|---|
 | **Reference** — learn, reimplement independently, copy nothing | No | Our choice (permissive possible) |
-| **Extract** — copy any EA/GeneralsX source | Yes | GPL-3.0-only + §7, non-negotiable |
+| **Extract** — copy any EA/GeneralsX source | Yes | GPL-3.0-or-later + §7, non-negotiable |
 
 **Always true regardless:** a *consuming game* compiles EA's actual GPLv3 game
 source, so the **shipped game is always EA-derived** — GPLv3 + §7 bind it even if
@@ -44,7 +48,7 @@ play downstream; it only reaches *the SDK itself* if we extract.
 Every source file carries, at the top:
 
 ```
-SPDX-License-Identifier: GPL-3.0-only
+SPDX-License-Identifier: GPL-3.0-or-later
 ```
 
 Should a file ever be extracted, it **also keeps its upstream copyright header verbatim**
@@ -67,7 +71,7 @@ Full wording in [`EA_ADDITIONAL_TERMS.md`](../EA_ADDITIONAL_TERMS.md).
 
 ## Practical consequences
 
-- **We ship the SDK as GPL-3.0-only by default.** A game shipped on it is a GPLv3
+- **We ship the SDK as GPL-3.0-or-later by default.** A game shipped on it is a GPLv3
   derivative (it compiles EA's source) and must comply: convey complete
   corresponding source, license the combined work GPLv3-compatibly, keep all
   notices, and carry EA's §7 terms.
@@ -84,7 +88,7 @@ Full wording in [`EA_ADDITIONAL_TERMS.md`](../EA_ADDITIONAL_TERMS.md).
 
 ## Provenance
 
-Two upstreams matter for copyright and attribution, both **GPL-3.0-only** and
+Two upstreams matter for copyright and attribution, both **GPL-3.0-or-later** and
 both carrying EA's §7 terms verbatim:
 
 - **EA** — original *Generals / Zero Hour* source (GPLv3, Feb 2025). The root.
@@ -96,7 +100,7 @@ both carrying EA's §7 terms verbatim:
 the chain (EA → GeneralsX → Mac/iOS → Lolendor). We treat it as a low-trust
 **reference implementation** for the web/WebGL2 approach — *not* an authoritative
 upstream and *not* an attribution target. AI generation does **not** strip GPL:
-it derives from EA's engine, so anything taken from it is still GPL-3.0-only.
+it derives from EA's engine, so anything taken from it is still GPL-3.0-or-later.
 Because its provenance and header hygiene are unreliable, **prefer re-deriving
 the web layer against GeneralsX + EA + the D3D8 spec over copy-pasting Lolendor**;
 where we do follow its approach, the result is our own GPLv3 code, not a Lolendor

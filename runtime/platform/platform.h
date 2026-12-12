@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Windowing/context seam. Backed by SDL3 today; the only thing d3d8webgl needs.
 #ifndef DX8WASM_PLATFORM_H
 #define DX8WASM_PLATFORM_H

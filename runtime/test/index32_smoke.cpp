@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // A D3DFMT_INDEX32 index buffer drawn through DrawIndexedPrimitive must be read as 32-bit
 // indices. The buffer path hard-coded GL_UNSIGNED_SHORT (only the user-pointer path,
 // DrawIndexedPrimitiveUP, honoured the format), so every 32-bit index was read as two 16-bit

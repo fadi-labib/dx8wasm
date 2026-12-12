@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Verifies the lit path transforms the vertex normal by the world matrix (so a
 // rotated unit lights correctly). Object normal is +X and the light points +X.
 //   rotated scene   — world = 90° about Z rotates the normal to +Y (⊥ light) so

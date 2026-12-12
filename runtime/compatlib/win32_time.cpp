@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // compatlib Tier 0 implementation. All timers derive from the one monotonic
 // browser clock (emscripten_get_now, milliseconds), so they stay consistent with
 // each other — QueryPerformanceCounter is that same time expressed in the fixed

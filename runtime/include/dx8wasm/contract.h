@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // dx8wasm — integration contract
 //
 // The ABI a consuming game targets. A DX8-era game keeps calling the standard

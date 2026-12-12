@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // See runtime/include/dx8wasm/opfs.h for why this exists and why it is not a
 // filesystem backend, and runtime/platform/opfs_internal.h for the wire format.
 #include "dx8wasm/opfs.h"

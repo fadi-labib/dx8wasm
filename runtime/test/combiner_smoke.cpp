@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Drives the 3.9 texture combiner path with D3DTOP_ADD. Texture (0.3,0.2,0.1)
 // plus diffuse (0.2,0.3,0.4) sum to (0.5,0.5,0.5) -> [128,128,128]. Under the
 // default MODULATE these would multiply to near-black, so the readback proves

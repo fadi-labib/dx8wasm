@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // A 1:1 textured blit on the pre-transformed path must reproduce its texels EXACTLY, including the
 // last column, with LINEAR filtering -- the way every tiled UI piece in Generals is drawn
 // (PushButtonImageDrawThree: native-size pieces, one quad each, exclusive atlas UVs). If sampling

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Cross-origin isolation via service worker, for static hosts that can't set
 // COOP/COEP response headers themselves. Injects those headers so the page
 // becomes crossOriginIsolated (required for SharedArrayBuffer / wasm threads).

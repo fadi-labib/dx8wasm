@@ -26,7 +26,7 @@ smokes driven by `web-runtime/test/phase2.gpu.test.mjs`.
 ## Global Constraints
 
 - Author every commit as `Fadi Labib <github@fadilabib.com>`. Never add an AI co-author line.
-- SPDX header `// SPDX-License-Identifier: GPL-3.0-only` on every new file.
+- SPDX header `// SPDX-License-Identifier: GPL-3.0-or-later` on every new file.
 - `bash scripts/ci.sh` must print `ALL GREEN` before any task is considered done.
 - Emscripten SDK pinned to 6.0.2 (`.emscripten-version`); `source <emsdk>/emsdk_env.sh` first.
 - Headless smokes render to a **4×4** canvas — they cannot catch viewport/full-canvas bugs.
@@ -82,7 +82,7 @@ behaviour change, so the existing suite is the test.
 - [ ] **Step 1: Create the shared header**
 
 ```cpp
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Which D3DFORMATs this backend can actually carry. Shared deliberately: the factory's
 // CheckDeviceFormat must answer from the SAME predicate the texture path enforces, or the
 // two drift and the engine picks a format that later fails to upload.
@@ -158,7 +158,7 @@ engine believes every format works and only finds out at upload time — after i
 Create `runtime/test/caps_query_smoke.cpp`:
 
 ```cpp
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // The factory's capability queries must agree with what the texture path can actually do.
 // A blanket D3D_OK here is worse than a refusal: WW3D builds its whole format table from
 // CheckDeviceFormat and then picks a format that only fails much later, at upload.
@@ -641,7 +641,7 @@ caller's buffer **uninitialised** — worse than returning zero, because it is n
 Create `runtime/test/honest_stubs_smoke.cpp`:
 
 ```cpp
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Entry points this backend does not implement must FAIL, not return D3D_OK. A stub that
 // reports success with a plausible value gets its value consumed — the save/restore idiom
 // turns it into corrupted state, which is how a GetRenderState stub once blanked a whole UI.

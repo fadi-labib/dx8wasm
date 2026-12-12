@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // D3D8 API declared independently from the public (documented) interface — the FULL
 // COM ABI, in canonical vtable order, so a game compiled against any standard
 // D3D8 header (MinGW-w64 / DXVK-native / real Windows) dispatches to the right

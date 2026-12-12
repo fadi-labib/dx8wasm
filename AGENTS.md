@@ -53,7 +53,7 @@ browser. If you are *consuming* the SDK to build a game/app, read
    that **distinguish correct from almost-correct** (non-identity operands).
 4. **Minimal (ponytail).** Smallest change that works. No speculative abstraction.
    Mark deliberate shortcuts with a `ponytail:` comment naming the ceiling.
-5. **SPDX header** on every source file: `// SPDX-License-Identifier: GPL-3.0-only`.
+5. **SPDX header** on every source file: `// SPDX-License-Identifier: GPL-3.0-or-later`.
 6. **Commits**: author `Fadi Labib <github@fadilabib.com>`; **never** add an AI
    co-author line. `scripts/check.sh` enforces SPDX + authorship + vendored-binary
    tracking (also runs as a PostToolUse hook).

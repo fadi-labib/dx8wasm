@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // compatlib Tier 2 — modules + threads. Everything is statically linked and the
 // default build is single-threaded, so these are honest stubs: no DLLs to load,
 // and CreateThread runs the body synchronously. Both log loudly the first time.

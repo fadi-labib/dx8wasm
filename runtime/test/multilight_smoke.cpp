@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Drives the 3.2 multi-light accumulation path: two enabled directional lights,
 // both hitting the quad head-on (N·L = 1), with diffuse colours that sum to a
 // third colour. A correct readback proves the shader accumulates across lights

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // 16-bit uncompressed texture decode. The engine's WW3D textureloader hands us
 // A4R4G4B4/R5G6B5/etc. (not just A8R8G8B8); staging must be 2 bytes/pixel and
 // expand to [B,G,R,A] on upload. A 4x4 A4R4G4B4 texture of solid red is uploaded

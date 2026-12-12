@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Drives the 2.6 render-state subset across five sub-scenes in one context:
 //   depth  — a far quad must NOT overwrite a nearer one (Z test + write)
 //   cull   — a front-facing triangle disappears under D3DCULL_CCW

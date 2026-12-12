@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Lit + textured geometry (D3DFVF_XYZ|NORMAL|TEX1) — the terrain/units path a
 // real game leans on. A head-on directional light gives lit color (0.5,1,1);
 // the texture is (1,0.5,0.5); MODULATE -> (0.5,0.5,0.5) = [128,128,128,255].

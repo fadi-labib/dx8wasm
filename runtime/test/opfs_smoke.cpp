@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Exercises the OPFS on-demand read protocol without a browser worker and without
 // threads: a test responder fills the reply in place, exactly as web/opfs-io-worker.js
 // would. The protocol (chunking across the 4 MiB window, contiguity across chunks,

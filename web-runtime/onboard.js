@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Client-side asset onboarding. The user points at their OWN game install; we
 // copy the needed data into OPFS on THEIR machine. Copyrighted game assets never
 // touch a server — we host only the (GPL) engine. This is what makes an

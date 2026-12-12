@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // The NDJSON -> OpenTelemetry reducer. Fixture in, expected spans/counters out — no
 // browser, no engine, so this stays a fast unit test.
 import assert from 'node:assert/strict';

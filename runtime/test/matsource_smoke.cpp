@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Verifies D3D8 material color sources (D3DRS_*MATERIALSOURCE) in the lit path.
 // The material diffuse is WHITE and the vertex diffuse is RED, lit by a white
 // directional light at N·L = 1:

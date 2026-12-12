@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Internal coverage sink. The device calls these when it meets a D3D8 token it
 // doesn't implement: each bumps the matching contract counter (+ fallbacks) and
 // fires the unhandled callback once per distinct token. The public read side is

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // The d3d8webgl device. Implements the FULL D3D8 COM vtable (so a game links and
 // dispatches correctly); the supported subset does real work, the rest are honest
 // stubs (log-once / coverage / sensible defaults) pending Phase C.

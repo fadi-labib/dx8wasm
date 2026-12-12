@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // States this backend deliberately ACCEPTS WITHOUT ACTING must not bump a coverage counter.
 // The counters mean "unimplemented, fell back"; a decision to no-op is not a gap, and letting
 // the two share a counter is how 40k/frame of D3DRS_PATCHSEGMENTS came to dominate a capture

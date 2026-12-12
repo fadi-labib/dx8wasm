@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Pins the D3D pixel-centre convention on the pre-transformed (D3DFVF_XYZRHW) path.
 //
 // In D3D8/9 a pixel's centre is at integer screen coordinates: pixel 10 spans x in [9.5, 10.5).

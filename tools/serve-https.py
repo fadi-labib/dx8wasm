@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# SPDX-License-Identifier: GPL-3.0-only
+# SPDX-License-Identifier: GPL-3.0-or-later
 # dx8wasm dev server. WASM+threads needs a *secure context* (SharedArrayBuffer)
 # and cross-origin isolation. This serves over TLS (self-signed) and sends
 # COOP/COEP/CORP so the page is crossOriginIsolated, with HTTP Range so large

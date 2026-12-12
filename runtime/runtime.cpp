@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Contract runtime entry points (dx8wasm-specific surface beyond stock D3D8).
 // A consuming game calls dx8wasm_init() once before Direct3DCreate8() to
 // configure the backend and logging; the rest of its rendering uses the stock

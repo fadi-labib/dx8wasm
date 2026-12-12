@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# SPDX-License-Identifier: GPL-3.0-only
+# SPDX-License-Identifier: GPL-3.0-or-later
 # Concatenate the core AI-consumable docs into a single llms-full.txt, for tools
 # that prefer one file over the linked llms.txt index. Regenerate after doc edits.
 set -euo pipefail

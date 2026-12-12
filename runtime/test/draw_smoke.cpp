@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Drives the 2.3 draw path: upload an FVF quad + indices, DrawIndexedPrimitive,
 // read back. Asserts the quad color at both a corner and the center (proves the
 // triangles actually fill the viewport, not just that a clear happened).

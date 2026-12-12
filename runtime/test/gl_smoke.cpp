@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Toolchain + rig proof: raw Emscripten WebGL2 context, clear, read back, report.
 // No SDL3, no D3D8 — a failure here is the toolchain or the test rig, nothing else.
 #include <emscripten/html5.h>

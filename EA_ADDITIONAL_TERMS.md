@@ -3,7 +3,7 @@
 dx8wasm itself contains no code from Electronic Arts' GPLv3 release of *Command &
 Conquer: Generals / Zero Hour*, nor from any fork of it. Every source file in this
 repository is an independent reimplementation of a Direct3D 8 / Win32 subset and
-carries only `SPDX-License-Identifier: GPL-3.0-only` (see `docs/LICENSING.md`).
+carries only `SPDX-License-Identifier: GPL-3.0-or-later` (see `docs/LICENSING.md`).
 
 These terms are reproduced here because the SDK exists to run games built from
 EA's source. Such a game is a GPLv3 derivative of EA's release, and under GPL

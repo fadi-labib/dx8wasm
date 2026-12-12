@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // DXT1 (S3TC) compressed texture decode. Generals' terrain/unit textures are
 // DXT-compressed. A 4x4 DXT1 block encoding solid red is uploaded via LockRect,
 // decoded on Unlock, and MODULATE'd with a white vertex color -> red [255,0,0,255].

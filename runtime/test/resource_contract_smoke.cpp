@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Three resource-contract fixes the review of 2026-08-29 flagged as untested, each of which was a
 // real gap in device.cpp:
 //   * a DXT texture-level surface (GetSurfaceLevel -> Surface8::LockRect) reports a BLOCK-row pitch,

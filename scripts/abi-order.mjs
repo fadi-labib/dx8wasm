@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // The vtable order of every D3D8 interface in runtime/d3d8/d3d8.h, checked against D3D8's own.
 //
 // An engine compiled against the real d3d8.h (GeneralsX uses DXVK's) calls methods by vtable SLOT,

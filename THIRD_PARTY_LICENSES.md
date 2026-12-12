@@ -1,6 +1,6 @@
 # Third-Party Licenses
 
-dx8wasm is GPL-3.0-only by choice (see `LICENSE` and `docs/LICENSING.md`). This
+dx8wasm is GPL-3.0-or-later by choice (see `LICENSE` and `docs/LICENSING.md`). This
 file inventories the external code the SDK actually links or vendors, and the
 projects it studied for behaviour without copying code. Keep it current whenever
 a dependency is added.

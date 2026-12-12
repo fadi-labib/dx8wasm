@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // compatlib Tier 1 — GlobalAlloc family over malloc. An 8-byte size header is
 // stored before the returned block so GlobalSize can report it; the returned
 // pointer stays 8-byte aligned.

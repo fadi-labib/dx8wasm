@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Streaming GAXD loader: fetch a .data archive by HTTP Range, decode segment by
 // segment, and write files into OPFS. Memory is bounded to one decompressed
 // segment regardless of archive size, so multi-GB games stream without OOM.

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // compatlib Tier 1 — file + directory + shell-path shims over POSIX (the
 // emscripten filesystem). Written independently from Win32 semantics. Windows paths use
 // backslashes; every entry point normalizes them to '/'. 64-bit file offsets

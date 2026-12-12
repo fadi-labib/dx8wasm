@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Drives the 3.3 point-light path with distance attenuation. A ±0.5 quad (normal
 // +Z) sits at z=0; a point light is on-axis at (0,0,2). By symmetry all four
 // vertices are equidistant (d = sqrt(4.5) = 2.1213), so the lit colour is uniform:
