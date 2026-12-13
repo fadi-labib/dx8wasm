@@ -4,7 +4,7 @@
 
 A DirectX 8 to WebGL2 translation layer for WebAssembly, for porting 1998 to 2005 Windows games that use the fixed-function pipeline. It implements the D3D8 COM surface, a fixed-function pipeline as generated GLSL, Win32 shims and a browser asset loader. Unsupported D3D8 features are flagged and counted, not silently drawn wrong.
 
-It was written for, and is proven by, one engine: the GPL-3.0 source of an RTS from 2003 (about 500k lines), which runs in a browser tab at 60 fps on desktop Chrome ([GeneralsX for Web](https://github.com/fadi-labib/generals-dx8wasm)).
+It was written for, and is proven by, one engine: the GPL-3.0 source of an RTS from 2003 (about 500k lines), which runs in a browser tab at 60 fps on desktop Chrome (measured on one Linux machine, where the browser caps it at 60) ([GeneralsX for Web](https://github.com/fadi-labib/generals-dx8wasm)).
 
 > **Licence: GPL-3.0-or-later.** A game linked against dx8wasm must be GPL-compatible. Details: [`docs/LICENSING.md`](docs/LICENSING.md).
 
@@ -33,7 +33,7 @@ Proven: a full 500k-LOC engine (the GPLv3 *Command & Conquer: Generals — Zero 
 
 ## Prior art and how this differs
 
-Prior art: Lolendor/Generals-WebAssembly, a browser port of the same engine that I studied for the WebGL2 approach before writing d3d8webgl; no code from it was copied (see [`docs/LICENSING.md`](docs/LICENSING.md)). dx8wasm implements the D3D8 COM surface on WebGL2 as a reusable layer; it is not tied to one game, and it flags and counts anything unimplemented rather than rendering it wrong.
+Prior art: Lolendor/Generals-WebAssembly, a browser port of the same engine that I studied for the WebGL2 approach before writing d3d8webgl; no code from it was copied (see [`docs/LICENSING.md`](docs/LICENSING.md)). dx8wasm implements the D3D8 COM surface on WebGL2 as a reusable layer; it is not tied to one game, and it flags and counts anything unimplemented rather than rendering it wrong. A separate project, [dvijoke](https://github.com/meerzulee/dvijoke) ("d8web") by meerzulee, is another Direct3D 8 to WebGL2 layer, written for the [GeneralsXWeb](https://github.com/meerzulee/GeneralsXWeb) port of the same engine at about the same time (July 2026); the two were developed independently and share no code.
 
 ## What it is NOT
 Not an emulator, not a magic button, not for modern DX11/12 AAA. No audio layer, no networking, and no WebGPU backend (parked, see `docs/ROADMAP.md`). See `SPEC.md` §2–3, §12 for the fit criteria and the "which strategy for which game" decision framework.
