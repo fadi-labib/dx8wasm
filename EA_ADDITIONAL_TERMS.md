@@ -1,11 +1,10 @@
 # EA Additional Terms (per GNU GPL Section 7)
 
-dx8wasm itself contains no code from Electronic Arts' GPLv3 release of *Command &
-Conquer: Generals / Zero Hour*, nor from any fork of it. Every source file in this
-repository is an independent reimplementation of a Direct3D 8 / Win32 subset and
-carries only `SPDX-License-Identifier: GPL-3.0-or-later` (see `docs/LICENSING.md`).
+dx8wasm contains a capability table and asset-packer code ported from Lolendor/Generals-WebAssembly, a fork of
+Electronic Arts' GPLv3 release of *Command & Conquer: Generals / Zero Hour* that carries
+these terms (see `THIRD_PARTY_LICENSES.md`). The terms are kept with it.
 
-These terms are reproduced here because the SDK exists to run games built from
+They are also reproduced here because the SDK exists to run games built from
 EA's source. Such a game is a GPLv3 derivative of EA's release, and under GPL
 Section 7 EA's additional terms **must be preserved and propagated** on any
 conveyance of it -- including a browser deployment built with dx8wasm. The text

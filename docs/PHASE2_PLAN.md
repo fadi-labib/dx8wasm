@@ -1,7 +1,7 @@
 # Phase 2 Plan — Runtime translation layer
 
 The hard core: make a D3D8 game's own C++ render calls work in the browser on
-WebGL2. Clean-room re-derived (ref: Lolendor; behavior ref: DXVK — see
+WebGL2. Re-derived, with some ported parts (ref: Lolendor; behavior ref: DXVK — see
 `LICENSING.md`). **Target: C&C Generals/Zero Hour** — coverage tracks its
 *measured* D3D8 surface so we always know the gap to a real menu render.
 

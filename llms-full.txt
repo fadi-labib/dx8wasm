@@ -46,12 +46,13 @@ browser. If you are *consuming* the SDK to build a game/app, read
 
 ## Non-negotiable conventions
 
-1. **Independent reimplementation, no code copied.** Re-derive from behavior and
+1. **Write it yourself, and credit what is ported.** Two parts are ported from the Lolendor web
+   fork (`THIRD_PARTY_LICENSES.md`). For everything new, re-derive from behavior and
    public API specs. You **may study** DXVK (zlib; `d3d9_fixed_function.cpp` is the
    fixed-function model), GeneralsX and the Lolendor web fork for *behavior* and for
    which Win32/D3D8 symbols a game needs — but **never paste** code from any of them,
    and **never** read Wine `wined3d` implementation (LGPL). Cite the behavioral source
-   in the commit message. The tree has no extracted upstream files; keep it that way or
+   in the commit message. Do not add more ported code, or
    follow `docs/LICENSING.md` to the letter.
 2. **Coverage, not silence.** Any D3D8 token / Win32 case you don't implement must
    **log loudly + fall back + count** (via `runtime/coverage/` or an `fprintf`),

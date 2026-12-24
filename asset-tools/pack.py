@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
+# Partly ported from scripts/web/packer.py in https://github.com/Lolendor/Generals-WebAssembly
+# by Lolendor, GPL-3.0. Modified here.
 """
 dx8wasm asset packer — pack a directory tree into one segmented-brotli archive.
 

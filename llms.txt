@@ -12,8 +12,8 @@ fog, texture combiners, render states, pre-transformed 2D, every primitive type)
 verified by one headless pixel/self-test smoke per feature on Linux CI. Two audiences: agents
 *building a game against* the SDK (start with SDK_REFERENCE + INTEGRATION), and
 agents *contributing to* the SDK (start with AGENTS + ARCHITECTURE). Core
-disciplines: independent re-derivation from behaviour and public API specs (no code
-copied from any game or fork), and "flag + fall back + count" for anything
+disciplines: independent re-derivation from behaviour and public API specs (ported
+code credited in THIRD_PARTY_LICENSES.md), and "flag + fall back + count" for anything
 unimplemented (never silently wrong).
 
 ## Build against the SDK (consumers)

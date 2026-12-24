@@ -1,5 +1,8 @@
 # Results — the pre-publish review and v0.1.0 (2026-09-03)
 
+> **Correction, 2026-12-24:** this review concluded that no code was copied. That was wrong: see
+> [`THIRD_PARTY_LICENSES.md`](../THIRD_PARTY_LICENSES.md).
+
 The repository was private and about to be published. A full read of the runtime and of the
 2026-08-28..30 commits, backed by two delegated reviews (runtime C++; licensing/docs/tooling) whose
 findings were each red-checked against the code before anything was changed, found real defects in

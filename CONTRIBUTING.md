@@ -10,7 +10,8 @@ Thanks for looking. Bug reports and pull requests are welcome.
   pinned in `.emscripten-version`.
 - If you want to use the SDK in a game rather than change it, start with
   [`docs/INTEGRATION.md`](docs/INTEGRATION.md) and [`docs/SDK_REFERENCE.md`](docs/SDK_REFERENCE.md).
-- **Independent reimplementation, no code copied.** Re-derive from behaviour and public API
+- **Write it yourself.** The ported parts are credited in
+  [`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md). For new code, re-derive from behaviour and public API
   specs. Do not paste code from EA's release, GeneralsX, other browser ports, DXVK or Wine; the
   provenance rules are in [`docs/LICENSING.md`](docs/LICENSING.md).
 

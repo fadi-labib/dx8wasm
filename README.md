@@ -10,7 +10,7 @@ It was written for, and is proven by, one engine: the GPL-3.0 source of an RTS f
 
 Old fixed-function Windows games (DirectX 8 / DirectDraw, ~1998–2005) are small, often open-source or already reimplemented, and — unlike modern AAA — genuinely portable to the web. dx8wasm packages the hard 80% (D3D8→WebGL2 translation, Win32 shims, browser asset streaming, build glue) so each new game is **"wire it up + fill the gaps it exposes"** instead of a months-long bespoke port.
 
-Proven: a full 500k-LOC engine (the GPLv3 *Command & Conquer: Generals — Zero Hour* source, via the GeneralsX port) runs in the browser on this SDK. dx8wasm is an independent reimplementation of the D3D8 and Win32 subset that engine needs; it contains no code from the game.
+Proven: a full 500k-LOC engine (the GPLv3 *Command & Conquer: Generals — Zero Hour* source, via the GeneralsX port) runs in the browser on this SDK. dx8wasm implements the D3D8 and Win32 subset that engine needs.
 
 ## What it is
 - `runtime/d3d8webgl` — implements the D3D8 COM API on **WebGL2** (a `d3d8.dll` for the browser).
@@ -33,7 +33,7 @@ Proven: a full 500k-LOC engine (the GPLv3 *Command & Conquer: Generals — Zero 
 
 ## Prior art and how this differs
 
-Prior art: Lolendor/Generals-WebAssembly, a browser port of the same engine that I studied for the WebGL2 approach before writing d3d8webgl; no code from it was copied (see [`docs/LICENSING.md`](docs/LICENSING.md)). dx8wasm implements the D3D8 COM surface on WebGL2 as a reusable layer; it is not tied to one game, and it flags and counts anything unimplemented rather than rendering it wrong. A separate project, [dvijoke](https://github.com/meerzulee/dvijoke) ("d8web") by meerzulee, is another Direct3D 8 to WebGL2 layer, written for the [GeneralsXWeb](https://github.com/meerzulee/GeneralsXWeb) port of the same engine at about the same time (July 2026); the two were developed independently and share no code.
+Prior art: [Lolendor/Generals-WebAssembly](https://github.com/Lolendor/Generals-WebAssembly), a browser port of the same engine. d3d8webgl was written after studying it: the capability table is ported from it, and parts of the texture and raster-state handling follow its approach (see [`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md)). dx8wasm implements the D3D8 COM surface on WebGL2 as a reusable layer; it is not tied to one game, and it flags and counts anything unimplemented rather than rendering it wrong. A separate project, [dvijoke](https://github.com/meerzulee/dvijoke) ("d8web") by meerzulee, is another Direct3D 8 to WebGL2 layer, written for the [GeneralsXWeb](https://github.com/meerzulee/GeneralsXWeb) port of the same engine at about the same time (July 2026); the two were developed independently and share no code.
 
 ## What it is NOT
 Not an emulator, not a magic button, not for modern DX11/12 AAA. No audio layer, no networking, and no WebGPU backend (parked, see `docs/ROADMAP.md`). See `SPEC.md` §2–3, §12 for the fit criteria and the "which strategy for which game" decision framework.
@@ -66,9 +66,9 @@ node web-runtime/test/phase2.gpu.test.mjs
 ```
 
 ## License
-**GPL-3.0-or-later**, by choice, across the whole SDK. dx8wasm is an independent
-reimplementation: no code from EA's GPLv3 Generals release, from GeneralsX, or from
-any other fork was copied — every file is an SPDX-only original, and
-`docs/LICENSING.md` has the provenance rules. EA's GPL §7 additional terms are
+**GPL-3.0-or-later**, by choice, across the whole SDK. dx8wasm is its own
+implementation, except for the capability table and parts of the asset packer, which are ported from
+Lolendor/Generals-WebAssembly (GPL-3.0), and some texture and raster-state handling that
+follows that project. `docs/LICENSING.md` has the provenance rules. EA's GPL §7 additional terms are
 reproduced in `EA_ADDITIONAL_TERMS.md` because any game built from EA's source on
 this SDK must carry them. See also `THIRD_PARTY_LICENSES.md`.
