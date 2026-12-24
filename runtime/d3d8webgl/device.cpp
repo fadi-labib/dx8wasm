@@ -108,8 +108,8 @@ uint32_t g_frameBufUploads = 0;
 //   1. waste_ratio = bytes_uploaded / bytes_locked. Predicted saving is
 //      buf_upload_ms * (1 - 1/waste_ratio); the bar is >= 1.5 ms before a change that can alter
 //      what is drawn is worth making.
-//   (AB-nn / GT-nn below are lesson IDs from the Generals integration repo's docs/RESULTS-* and
-//   docs/LESSONS-* files: the measurements were taken against the real game, not in this repo.)
+//   (AB-nn / GT-nn below are lesson IDs from the Generals integration repo's docs/archive/RESULTS-* and
+//   docs/archive/LESSONS-* files: the measurements were taken against the real game, not in this repo.)
 //   2. Whether the cost is per-BYTE or per-CALL at all. AB-06 established the 461 us upload was a
 //      pipeline STALL, and stall cost does not scale with bytes. GL_DYNAMIC_DRAW already attacked
 //      that. If per-upload time stays flat across scenes while bytes_uploaded swings, cutting
@@ -316,7 +316,7 @@ struct GLBuffer {
     // time x1.65). Both were required before touching this: a large waste ratio alone would not
     // have justified it, because AB-06 showed the cost was once a pipeline STALL, and stall cost
     // does not scale with bytes. Written up in the Generals integration repo (generals-dx8wasm),
-    // docs/RESULTS-2026-08-07-buffer-upload-ranges.md.
+    // docs/archive/RESULTS-2026-08-07-buffer-upload-ranges.md.
     UINT up_off = 0, up_size = (UINT)cpu.size();
     bool upload_all = true;
     {
@@ -355,7 +355,7 @@ struct GLBuffer {
     if (!glbuf) glGenBuffers(1, &glbuf);
     glBindBuffer(target, glbuf);
     // Measured 2026-08-07: this call was 88% of the whole frame -- 60 buffer uploads per frame at
-    // 461 us each on ANGLE/OpenGL (integration repo, docs/RESULTS-2026-08-06-angle-backend.md, AB-06). 461 us is not
+    // 461 us each on ANGLE/OpenGL (integration repo, docs/archive/RESULTS-2026-08-06-angle-backend.md, AB-06). 461 us is not
     // transfer cost for a buffer this size; it is a PIPELINE STALL. GL_STATIC_DRAW promises "written
     // once, drawn many times", so the driver places the buffer in device-local memory and, when the
     // same buffer is rewritten mid-frame, has to wait for the GPU to finish reading it first.
@@ -977,7 +977,7 @@ struct Device8 : IDirect3DDevice8 {
   // backend was moved off NVIDIA's OpenGL driver onto Vulkan (2.3x, 30 -> 71 FPS), and the 4080
   // sat at idle clocks (P8, 210 MHz, 10 W of 320) mid-skirmish because commands were not
   // reaching it fast enough to wake it. See
-  // the Generals integration repo (generals-dx8wasm), docs/RESULTS-2026-08-06-angle-backend.md.
+  // the Generals integration repo (generals-dx8wasm), docs/archive/RESULTS-2026-08-06-angle-backend.md.
   //
   // "Reduce the number of draw calls" is the obvious response to that, and until these two
   // gauges existed it was an ASSUMPTION: nothing measured how many calls a frame issues or what
