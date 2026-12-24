@@ -2,7 +2,7 @@
 
 **A reusable SDK for porting classic DirectX-8-era Windows games to WebAssembly (browser).**
 
-Status: **historical design document (July 2026).** It records the original design and phase plan. The code was then written as an independent reimplementation — nothing was extracted from the reference port — and the current state lives in `docs/ROADMAP.md`, `docs/ARCHITECTURE.md`, `docs/CONFORMANCE.md` and `docs/LICENSING.md`. Where this document and those disagree, they win.
+Status: **historical design document (July 2026).** It records the original design and phase plan. The code was then mostly written from scratch, with some parts ported from the reference port (`THIRD_PARTY_LICENSES.md`), and the current state lives in `docs/ROADMAP.md`, `docs/ARCHITECTURE.md`, `docs/CONFORMANCE.md` and `docs/LICENSING.md`. Where this document and those disagree, they win.
 
 ---
 
@@ -138,7 +138,7 @@ Formal ABI: `runtime/include/dx8wasm/contract.h`.
 
 ## 11. Provenance & the reference port
 
-Copyright-bearing upstreams (both GPL-3.0-or-later, both preserve EA's §7 terms): **EA** (GPLv3 *Generals/Zero Hour* source, the root) and **fbraz3/GeneralsX** (the cross-platform port — our authoritative derivative upstream). **Lolendor/Generals-WebAssembly** (EA → GeneralsX → Mac/iOS → Lolendor) is a third-party port, used as a behavioural reference only for the WebGL2 approach; no code copied, and it is not an upstream or attribution target. Anything drawn from it would stay GPL-3.0-or-later, since it derives from EA's engine. We **prefer re-deriving** the web-agnostic layers against GeneralsX + EA + the D3D8 spec over copying Lolendor, plus DXVK (permissive) for the fixed-function core. See `docs/LICENSING.md` for provenance rules.
+Copyright-bearing upstreams (both GPL-3.0-or-later, both preserve EA's §7 terms): **EA** (GPLv3 *Generals/Zero Hour* source, the root) and **fbraz3/GeneralsX** (the cross-platform port — our authoritative derivative upstream). **Lolendor/Generals-WebAssembly** (EA → GeneralsX → Mac/iOS → Lolendor) is a third-party port that the WebGL2 approach was studied from. The capability table and parts of the asset packer are ported from it, and it is credited in `THIRD_PARTY_LICENSES.md`. Anything drawn from it stays GPL-3.0. We **prefer re-deriving** the web-agnostic layers against GeneralsX + EA + the D3D8 spec over copying Lolendor, plus DXVK (permissive) for the fixed-function core. See `docs/LICENSING.md` for provenance rules.
 
 ## 12. Alternatives & the decision framework (know when NOT to use dx8wasm)
 
@@ -154,7 +154,7 @@ Copyright-bearing upstreams (both GPL-3.0-or-later, both preserve EA's §7 terms
 
 ## 13. Licensing
 
-**GPL-3.0-or-later, uniformly, by choice.** This section originally planned to *extract* the core (`d3d8webgl`, `compatlib`, `web-runtime`, `asset-tools`) from EA's GPLv3 release via the Lolendor reference. That is not what happened: every file in the tree is an independent reimplementation carrying only its own SPDX header, so the SDK is not EA-derived and EA's GPL §7 terms do not bind it. They are reproduced in `EA_ADDITIONAL_TERMS.md` because consuming games (which compile EA's source) are GPLv3 derivatives and must carry them. `graphics-ff` models DXVK (zlib) behaviorally without copying code. Permissive relicensing of SDK components stays possible precisely because nothing was extracted; the moment something is, the affected component is GPLv3 + §7 for good. Authoritative details and the decision table: `docs/LICENSING.md` (§"Does this bind the SDK?"), plus `LICENSE` and `THIRD_PARTY_LICENSES.md`.
+**GPL-3.0-or-later, uniformly, by choice.** This section originally planned to *extract* the core (`d3d8webgl`, `compatlib`, `web-runtime`, `asset-tools`) from EA's GPLv3 release via the Lolendor reference. That is mostly not what happened: the tree is its own implementation, except for the capability table and parts of the asset packer, ported from Lolendor/Generals-WebAssembly, and code that follows that project (`THIRD_PARTY_LICENSES.md`). EA's GPL §7 terms are kept in `EA_ADDITIONAL_TERMS.md` for that code, and because consuming games (which compile EA's source) are GPLv3 derivatives and must carry them. `graphics-ff` models DXVK (zlib) behaviorally without copying code. A component that contains ported code stays GPL-3.0; permissive relicensing would first need those parts rewritten and the rest checked. Authoritative details and the decision table: `docs/LICENSING.md` (§"Does this bind the SDK?"), plus `LICENSE` and `THIRD_PARTY_LICENSES.md`.
 
 ## 14. Roadmap
 

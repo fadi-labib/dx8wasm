@@ -11,7 +11,8 @@
 #include "d3d8/d3d8.h"
 #include <cstring>
 
-// Ported from Leondore's d3d8webgl FillCaps. A near-empty cap set steers terrain to a
+// Ported from FillCaps in https://github.com/Lolendor/Generals-WebAssembly
+// (d3d8webgl) by Lolendor, GPL-3.0. Modified here. A near-empty cap set steers terrain to a
 // degraded blend fallback (opaque overlay squares) and filtering to nearest.
 inline void fill_caps(D3DCAPS8* c) {
   std::memset(c, 0, sizeof *c);
